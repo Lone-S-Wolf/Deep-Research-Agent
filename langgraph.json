@@ -1,0 +1,9 @@
+{
+    "graphs": {
+        "deep-research-agent": "main:app"
+    },
+    "dependencies": [
+        "langgraph"
+    ],
+    "env": ".env"
+}
