@@ -91,10 +91,19 @@ def build_planner_prompt(
             "topic": string
           }}
         }}
+        
+        OUTPUT FORMAT RULES:
+        You MUST return valid JSON.
+        Do NOT include markdown.
+        Do NOT include comments.
+        Do NOT include trailing commas.
+        Do NOT include explanations.
+        Return ONLY a JSON object.
+
 
         CONSTRAINTS:
         - 3-7 topics if possible
-        - 2-6 subtopics per topic
+        - 2-5 subtopics per topic
         - Priority values must start at 1 (highest) and be consecutive
         - Rationale: 1-2 short sentences per topic
     """

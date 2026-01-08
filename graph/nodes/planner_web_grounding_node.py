@@ -24,7 +24,7 @@ def _extract_planner_signals(
         response = llm.chat.completions.create(
             model="gpt-oss-20b",
             messages=[{"role": "user", "content": prompt}],
-            temperature=0.7,
+            temperature=0.3,
         )
 
         content = response.choices[0].message.content

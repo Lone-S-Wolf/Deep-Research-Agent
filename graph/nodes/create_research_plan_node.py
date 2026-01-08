@@ -39,10 +39,7 @@ def create_research_plan(state: "GraphState") -> "GraphState":
     llm = get_llm()
 
     plan: Dict
-
-    # -------------------------------
-    # LLM-based planning
-    # -------------------------------
+    
     if llm:
         prompt = build_planner_prompt(
             canonical_query=canonical_query,
@@ -54,11 +51,13 @@ def create_research_plan(state: "GraphState") -> "GraphState":
             response = llm.chat.completions.create(
                 model=PLANNER_EVALUATOR_MODEL,
                 messages=[{"role": "user", "content": prompt}],
-                temperature=0.7,
-                max_tokens=1500,
+                temperature=0.0,
+                max_tokens=2000,
             )
 
             content = response.choices[0].message.content
+            
+            print(content)
             parsed = json.loads(content)
 
             # Minimal structural validation
