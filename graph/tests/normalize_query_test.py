@@ -3,7 +3,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# Import the node
 from graph.nodes.normalize_query_node import normalize_query
 
 # Minimal state required by this node

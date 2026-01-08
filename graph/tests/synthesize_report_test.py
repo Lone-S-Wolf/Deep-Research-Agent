@@ -594,7 +594,7 @@ def run_manual_synthesis_test():
     report = updated_state.get("final_report")
 
     if not report:
-        print("❌ No report generated.")
+        print("No report generated.")
         return
 
     print("\n========== SYNTHESIZED REPORT ==========\n")

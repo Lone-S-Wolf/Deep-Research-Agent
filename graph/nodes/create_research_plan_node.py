@@ -57,7 +57,6 @@ def create_research_plan(state: "GraphState") -> "GraphState":
 
             content = response.choices[0].message.content
             
-            print(content)
             parsed = json.loads(content)
 
             # Minimal structural validation
