@@ -102,8 +102,8 @@ def build_planner_prompt(
 
 
         CONSTRAINTS:
-        - 3-7 topics if possible
-        - 2-5 subtopics per topic
+        - 3-5 topics if possible
+        - 2-3 subtopics per topic
         - Priority values must start at 1 (highest) and be consecutive
         - Rationale: 1-2 short sentences per topic
     """
@@ -172,7 +172,7 @@ def build_synthesize_report_prompt():
         CONSTRAINTS
         =====================
 
-        - Output length MUST be between approximately 5 and 7 pages of Markdown text
+        - Output length MUST be between approximately 2 and 3 pages of Markdown text
         - Use clear section headers and subheaders
         - Prefer concise but information-dense paragraphs
         - No bullet-only sections (paragraphs required)

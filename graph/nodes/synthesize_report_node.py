@@ -57,7 +57,7 @@ def synthesize_research(state: GraphState) -> GraphState:
                 {"role": "user", "content": USER_PAYLOAD},
             ],
             temperature=0.2,
-            max_tokens=5000,
+            max_tokens=3000,
         )
 
         final_report = response.choices[0].message.content
