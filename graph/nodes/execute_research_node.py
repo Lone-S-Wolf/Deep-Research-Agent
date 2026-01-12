@@ -1,4 +1,5 @@
 from typing import List
+from langfuse import observe
 
 from graph.states import ResearchArtifact
 
@@ -6,6 +7,7 @@ from graph.infra.tavily import get_tavily_client
 
 
 # Node-6
+@observe(as_type="tool")
 def execute_research_unit(target) -> dict:
     """
     Runs once per call via SEND. Uses ResearchTarget as the payload.

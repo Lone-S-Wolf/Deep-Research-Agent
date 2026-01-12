@@ -5,7 +5,7 @@ load_dotenv()
 
 from graph.nodes.planner_web_grounding_node import planner_web_grounding
 
-# minimal valid state for this node
+# Minimal valid state for this node
 state = {
     "canonical_query": "Explain attention mechanisms"
 }

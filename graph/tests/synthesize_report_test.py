@@ -1,5 +1,3 @@
-from pprint import pprint
-
 from dotenv import load_dotenv
 load_dotenv()
 
@@ -13,9 +11,7 @@ def run_manual_synthesis_test():
     Paste a previously generated graph state here.
     """
 
-    # -------------------------------
-    # PASTE YOUR REAL STATE HERE
-    # -------------------------------
+    # Simulated Graph state
     state: GraphState = {
         "canonical_query": "Langfuse",
         "plan": {
@@ -582,15 +578,11 @@ def run_manual_synthesis_test():
         ]              
     }
 
-    # -------------------------------
-    # RUN SYNTHESIS
-    # -------------------------------
+    # Starting synthesis
     print("\nRunning synthesis...\n")
     updated_state = synthesize_research(state)
 
-    # -------------------------------
-    # OUTPUT
-    # -------------------------------
+    # Output
     report = updated_state.get("final_report")
 
     if not report:

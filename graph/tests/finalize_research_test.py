@@ -2,6 +2,7 @@ from graph.nodes.finalize_research_node import finalize_research_execution
 from graph.states import GraphState
 
 
+# Simulating no error
 def test_finalize_research_execution_no_gaps():
     state: GraphState = {
         "plan": {
@@ -41,6 +42,7 @@ def test_finalize_research_execution_no_gaps():
     print("test_finalize_research_execution_no_gaps passed")
 
 
+# Simulating error
 def test_finalize_research_execution_with_gaps():
     state: GraphState = {
         "plan": {

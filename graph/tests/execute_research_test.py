@@ -46,7 +46,7 @@ def test_execute_research_unit_success():
     ):
         result = execute_research_unit(target)
 
-    # -------- Assertions --------
+    # Assertions
     assert isinstance(result, dict)
     assert "research_artifacts" in result
 

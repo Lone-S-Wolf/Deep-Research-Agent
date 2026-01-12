@@ -1,5 +1,6 @@
 from typing import cast, List
 import json
+from langfuse import observe
 
 from graph.states import GraphState
 
@@ -38,6 +39,7 @@ def _extract_planner_signals(
 
 
 # Node-2
+@observe(as_type="generation")
 def planner_web_grounding(state: "GraphState") -> "GraphState":
     """
     Planner-time web grounding (via shallow web-search).

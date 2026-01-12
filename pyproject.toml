@@ -30,6 +30,7 @@ dependencies = [
     "jsonpointer==3.0.0",
     "jsonschema-rs==0.29.1",
     "langchain-core==1.2.6",
+    "langfuse>=3.11.2",
     "langgraph==1.0.5",
     "langgraph-api==0.6.18",
     "langgraph-checkpoint==3.0.1",

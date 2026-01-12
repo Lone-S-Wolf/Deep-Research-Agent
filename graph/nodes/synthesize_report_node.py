@@ -1,4 +1,5 @@
 from typing import cast, List, Dict
+from langfuse import observe
 
 from graph.states import GraphState, ResearchArtifact
 
@@ -7,6 +8,7 @@ from graph.infra.prompts import build_synthesize_report_prompt, build_synthesize
 
 
 # Node-8
+@observe(as_type="generation")
 def synthesize_research(state: GraphState) -> GraphState:
     """
     Single-pass research synthesis.

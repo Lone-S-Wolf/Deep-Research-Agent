@@ -1,5 +1,6 @@
 from typing import cast, Dict
 import json
+from langfuse import observe
 
 from graph.states import GraphState
 
@@ -23,6 +24,7 @@ def _minimal_fallback_plan(query: str) -> Dict:
 
 
 # Node-3
+@observe(as_type="generation")
 def create_research_plan(state: "GraphState") -> "GraphState":
     """
     Create a structured research plan based on planner grounding.
