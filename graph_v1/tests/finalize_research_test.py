@@ -1,5 +1,5 @@
-from graph.nodes.finalize_research_node import finalize_research_execution
-from graph.states import GraphState
+from graph_v1.nodes.finalize_research_node import finalize_research_execution
+from graph_v1.states import GraphState
 
 
 # Simulating no error

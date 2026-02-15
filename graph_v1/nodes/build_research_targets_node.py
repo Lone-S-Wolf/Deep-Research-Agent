@@ -1,6 +1,6 @@
 from typing import cast, List
 
-from graph.states import GraphState, ResearchTarget
+from graph_v1.states import GraphState, ResearchTarget
 
 
 # Node -5

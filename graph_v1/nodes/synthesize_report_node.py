@@ -1,10 +1,10 @@
 from typing import cast, List, Dict
 from langfuse import observe
 
-from graph.states import GraphState, ResearchArtifact
+from graph_v1.states import GraphState, ResearchArtifact
 
-from graph.infra.llms import get_llm, SYNTHESIS_MODEL
-from graph.infra.prompts import build_synthesize_report_prompt, build_synthesize_report_user_payload
+from graph_v1.infra.llms import get_llm, SYNTHESIS_MODEL
+from graph_v1.infra.prompts import build_synthesize_report_prompt, build_synthesize_report_user_payload
 
 
 # Node-8

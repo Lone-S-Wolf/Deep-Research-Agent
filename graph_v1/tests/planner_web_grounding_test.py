@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from graph.nodes.planner_web_grounding_node import planner_web_grounding
+from graph_v1.nodes.planner_web_grounding_node import planner_web_grounding
 
 # Minimal valid state for this node
 state = {

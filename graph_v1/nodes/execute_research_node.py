@@ -1,9 +1,9 @@
 from typing import List
 from langfuse import observe
 
-from graph.states import ResearchArtifact
+from graph_v1.states import ResearchArtifact
 
-from graph.infra.tavily import get_tavily_client
+from graph_v1.infra.tavily import get_tavily_client
 
 
 # Node-6

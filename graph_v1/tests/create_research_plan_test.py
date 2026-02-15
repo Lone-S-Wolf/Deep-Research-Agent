@@ -4,7 +4,7 @@ load_dotenv()
 
 from pprint import pprint
 
-from graph.nodes.create_research_plan_node import create_research_plan
+from graph_v1.nodes.create_research_plan_node import create_research_plan
 
 
 def run_test():

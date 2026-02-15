@@ -1,6 +1,6 @@
 from typing import cast
 
-from graph.states import GraphState
+from graph_v1.states import GraphState
 
 
 # Node-7

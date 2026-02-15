@@ -1,6 +1,6 @@
 from langgraph.types import Send
 
-from graph.states import GraphState
+from graph_v1.states import GraphState
 
 
 # Route for fan-out using Send at Node-5

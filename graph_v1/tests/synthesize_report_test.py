@@ -1,8 +1,8 @@
 from dotenv import load_dotenv
 load_dotenv()
 
-from graph.nodes.synthesize_report_node import synthesize_research
-from graph.states import GraphState
+from graph_v1.nodes.synthesize_report_node import synthesize_research
+from graph_v1.states import GraphState
 
 
 def run_manual_synthesis_test():

@@ -1,8 +1,8 @@
 from typing import Dict, List
 from unittest.mock import patch
 
-from graph.nodes.execute_research_node import execute_research_unit
-from graph.states import ResearchArtifact
+from graph_v1.nodes.execute_research_node import execute_research_unit
+from graph_v1.states import ResearchArtifact
 
 
 # Fake Tavily client

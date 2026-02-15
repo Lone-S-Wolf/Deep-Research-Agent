@@ -1,18 +1,18 @@
 from langgraph.graph import StateGraph, START, END
 
-from graph.states import GraphState
+from graph_v1.states import GraphState
 
-from graph.nodes.normalize_query_node import normalize_query
-from graph.nodes.planner_web_grounding_node import planner_web_grounding
-from graph.nodes.create_research_plan_node import create_research_plan
-from graph.nodes.human_plan_review_node import human_review_plan
-from graph.nodes.build_research_targets_node import build_research_targets
-from graph.nodes.execute_research_node import execute_research_unit
-from graph.nodes.finalize_research_node import finalize_research_execution
-from graph.nodes.synthesize_report_node import synthesize_research
+from graph_v1.nodes.normalize_query_node import normalize_query
+from graph_v1.nodes.planner_web_grounding_node import planner_web_grounding
+from graph_v1.nodes.create_research_plan_node import create_research_plan
+from graph_v1.nodes.human_plan_review_node import human_review_plan
+from graph_v1.nodes.build_research_targets_node import build_research_targets
+from graph_v1.nodes.execute_research_node import execute_research_unit
+from graph_v1.nodes.finalize_research_node import finalize_research_execution
+from graph_v1.nodes.synthesize_report_node import synthesize_research
 
-from graph.routes.research_task_creator_route import research_task_creator
-from graph.routes.human_plan_review_route import route_after_plan_review
+from graph_v1.routes.research_task_creator_route import research_task_creator
+from graph_v1.routes.human_plan_review_route import route_after_plan_review
 
 
 # Graph builder function for assembling the graph

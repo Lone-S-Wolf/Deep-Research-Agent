@@ -1,5 +1,5 @@
-from graph.nodes.build_research_targets_node import build_research_targets
-from graph.states import GraphState
+from graph_v1.nodes.build_research_targets_node import build_research_targets
+from graph_v1.states import GraphState
 
 from pprint import pprint
 
